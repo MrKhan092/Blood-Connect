@@ -9,7 +9,7 @@ const inventorySchema = new mongoose.Schema(
     },
     bloodGroup: {
       type: String,
-      required: [true, "blood group is require"],
+      required: [true, "blood group is required"],
       enum: ["O+", "O-", "AB+", "AB-", "A+", "A-", "B+", "B-"],
     },
     quantity: {
